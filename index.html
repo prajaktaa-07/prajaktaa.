@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prajakta Nalawade Portfolio</title>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./newpra.jpg" alt="Prajakta Nalawade" width="80">
+        </figure>
+        <div class="info-content">
+          <h1 class="name" title="Prajakta Nalawade">Prajakta Nalawade</h1>
+          <p class="title">Final Year CS student</p>
+        </div>
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <!-- Contacts -->
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:nalawadeprajakta00@gmail.com" class="contact-link">nalawadeprajakta00@gmail.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+917666475311" class="contact-link">+91-7666475311</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Pune</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <!-- Social Links -->
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://github.com/prajaktaa-07" class="social-link" target="_blank">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/your-linkedin-id/" class="social-link" target="_blank">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li><a href="#" data-nav-link data-page="about">About</a></li>
+          <li><a href="#" data-nav-link data-page="resume">Resume</a></li>
+          <li><a href="#" data-nav-link data-page="projects">Projects</a></li>
+        </ul>
+      </nav>
+
+      <!-- ABOUT -->
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About</h2>
+        </header>
+        <section class="about-text">
+          <p>
+            I am a final-year Computer Science undergraduate with a CGPA of 8.22, passionate about building web applications and practical digital solutions.
+          </p>
+          <p>
+            I enjoy creating functional, user-friendly, and visually appealing applications that solve real-world problems. Enthusiastic about learning new technologies, improving my development skills, and contributing to projects that have meaningful impact.
+          </p>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="service">
+          <h3 class="h3 service-title">What I'm Doing</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./icon-design.svg" alt="design icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Frontend</h4>
+                <p class="service-item-text">Focused on building responsive, user-friendly, and visually clear web interfaces.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Development</h4>
+                <p class="service-item-text">Creating responsive and easy-to-use websites.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">UI Design</h4>
+                <p class="service-item-text">Learning Figma to design simple and user-friendly interfaces.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- RESUME -->
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <!-- Education -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Education</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">JSPM’s Rajarshi Shahu College of Engineering</h4>
+              <span>2022 — 2026</span>
+              <p class="timeline-text">B-Tech in Computer Engineering - 8.22 (CGPA)</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Mudhoji High School and Jr. College, Phaltan</h4>
+              <span>2021 — 2022</span>
+              <p class="timeline-text">HSC - 66.17 %</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Mudhoji High School and Jr. College, Phaltan</h4>
+              <span>2019 — 2020</span>
+              <p class="timeline-text">SSC - 92.2 %</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Experience -->
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">EY Global Delivery Services & AICTE - Internship</h4>
+              <span>Mar 2025 - Apr 2025</span>
+              <p class="timeline-text">
+                Completed a 6-week internship on Building Modern Web Applications with MERN Stack, gaining hands-on experience in full-stack development, MongoDB, REST API integration.
+              </p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Apptware Hackathon</h4>
+              <span>Jan 2025</span>
+              <p class="timeline-text">
+                Contributed ideas and collaborated with the team to design a functional web app prototype under time constraints.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Skills -->
+        <section class="skill">
+          <h3 class="h3 skills-title">My Skills</h3>
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Programming (C, C++, Java)</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Databases (MySQL, MongoDB)</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Web Development (HTML, CSS, JS, REST APIs)</h5>
+                <data value="75">75%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Core CS (DBMS, OOPs, Networks)</h5>
+                <data value="65">65%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 65%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Tools (GitHub, VS Code, XAMPP)</h5>
+                <data value="70">70%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Currently Learning (React.js, Node.js, Express.js)</h5>
+                <data value="50">50%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 50%;"></div>
+              </div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Exploring (Basics of UI/UX Design)</h5>
+                <data value="40">40%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 40%;"></div>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <a href="./Hushh.pdf" target="_blank" class="resume-btn">View Resume</a>
+      </article>
+
+      <!-- PROJECTS -->
+      <article class="projects" data-page="projects">
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+        <section class="projects-list">
+          <div class="project-card">
+            <h3 class="h3 project-title">Food Ordering System | C++, OOPS, File Handling, Data Structures, STL</h3>
+            <p class="project-desc">
+              Console-based application for managing food orders with menu display, order placement, modification, and billing. Optimized with file handling and data structures.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3 class="h3 project-title">Food-Redistribution Platform | React.js, Node.js, Express.js, MongoDB</h3>
+            <p class="project-desc">
+              Full-stack web application enabling real-time food redistribution with role-based authentication, location search, and data management.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3 class="h3 project-title">Employee Record Management | PHP, MySQL, HTML, CSS, JS</h3>
+            <p class="project-desc">
+              Web system with CRUD operations for personnel records, using MySQL for database connectivity to improve data storage and retrieval efficiency.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3 class="h3 project-title">Snake Game | Java, OOP, Arrays, Loops</h3>
+            <p class="project-desc">
+              Traditional snake game implementing Java fundamentals, with score tracking, collision detection, and keyboard controls.
+            </p>
+          </div>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Custom JS -->
+  <script src="./script.js"></script>
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
